@@ -14,6 +14,7 @@ const PrivacyPolicy: React.FC = () => (
           Privacy Policy
         </h1>
         <p className="mt-3 text-xl font-medium text-gray-600 dark:text-gray-300">TinyTopple MR</p>
+        <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">Last updated: December 23, 2026</p>
       </header>
 
       <div className="space-y-10 leading-7">
@@ -49,8 +50,8 @@ const PrivacyPolicy: React.FC = () => (
               (Passthrough), is handled.
             </li>
             <li>
-              How the Game interacts with the Meta Platform SDK for cloud saves, achievements, and
-              age category verification.
+              How the Game interacts with the Meta Platform SDK for entitlement checks, optional
+              in-app purchases (add-ons), cloud saves, achievements, and age category verification.
             </li>
             <li>What platforms (Meta Platforms, Inc.) collect on their own behalf.</li>
           </ul>
@@ -92,6 +93,13 @@ const PrivacyPolicy: React.FC = () => (
               <strong>Local Device Storage:</strong> All level progression, stars earned, high
               scores, and audio/comfort settings are saved locally on your headset device.
             </li>
+            <li>
+              <strong>Room Decor Placement:</strong> When you place decorations, pets, or toys in your
+              room, the Game saves their positions on your headset so they appear in the same place
+              next time. These positions are stored only on your device (using Meta Quest spatial
+              anchors and the Game&apos;s local save file) and are never uploaded to us. Removing an
+              item or uninstalling the Game deletes them.
+            </li>
           </ul>
           <p className="mt-3">
             We do not operate external private servers that collect, store, or profile your personal
@@ -132,9 +140,11 @@ const PrivacyPolicy: React.FC = () => (
             </li>
             <li>
               <strong>Data handling:</strong> Passthrough camera feeds and room geometry are managed
-              entirely at the Meta Horizon OS system level. The Game receives surface bounds solely
-              to align virtual 3D coordinates. No photos, video streams, camera feeds, or room
-              layouts are ever captured, saved, or transmitted.
+              entirely at the Meta Horizon OS system level. The Game receives surface bounds only to
+              place the play table and your decorations. No photos, video streams, or camera feeds
+              are ever captured, saved, or transmitted. The only room-related data the Game keeps is
+              the position of items you place yourself (see &quot;Room Decor Placement&quot; above),
+              stored locally on your headset.
             </li>
           </ul>
         </section>
@@ -148,6 +158,20 @@ const PrivacyPolicy: React.FC = () => (
             Developer Data Use Policy:
           </p>
           <ul className="mt-3 list-disc space-y-3 pl-6">
+            <li>
+              <strong>Entitlement Check:</strong> When the Game starts, it asks the Meta platform
+              whether your Meta account owns the Game. Only a yes/no answer is returned to the Game.
+            </li>
+            <li>
+              <strong>In-App Purchases (Add-ons):</strong> The Game offers optional cosmetic add-ons
+              (room decorations, pets, sky toys, and ball/slingshot skins). Purchases are handled
+              entirely by Meta&apos;s checkout. To show prices and unlock the items you own, the Game
+              uses your Meta User ID with the Meta in-app purchase service to read your list of
+              purchased add-ons. We never see or store your payment details, and we do not keep
+              purchase records on our own servers. Your purchases stay linked to your Meta account
+              so they are restored on any headset where you sign in. Refunds and billing questions
+              are handled through Meta.
+            </li>
             <li>
               <strong>Cloud Backup (Cloud Saves):</strong> Your Meta Account ID is linked with your
               game progress (stars, unlocked levels, and settings) so Meta can automatically restore
@@ -190,6 +214,10 @@ const PrivacyPolicy: React.FC = () => (
             <li>
               <strong>Delete Local Headset Data:</strong> Uninstalling the game from your Meta Quest
               headset via the Horizon OS library removes all local save files and cache immediately.
+            </li>
+            <li>
+              <strong>Purchase History:</strong> Purchase records are kept by Meta as part of your
+              Meta account. To review or delete them, use Meta&apos;s account and privacy settings.
             </li>
             <li>
               <strong>Delete Support Correspondence:</strong> If you have emailed us for customer
@@ -236,8 +264,9 @@ const PrivacyPolicy: React.FC = () => (
               (Art. 6(1)(f) GDPR).
             </li>
             <li>
-              Cloud saves and achievements are processed by Meta Platforms, Inc. as an independent
-              data controller under Meta&apos;s legal frameworks.
+              Cloud saves, achievements, entitlement checks, and in-app purchases are processed by
+              Meta Platforms, Inc. as an independent data controller under Meta&apos;s legal
+              frameworks.
             </li>
           </ul>
         </section>
