@@ -14,7 +14,7 @@ const PrivacyPolicy: React.FC = () => (
           Privacy Policy
         </h1>
         <p className="mt-3 text-xl font-medium text-gray-600 dark:text-gray-300">TinyTopple MR</p>
-        <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">Last updated: December 23, 2026</p>
+        <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">Last updated: December 25, 2026</p>
       </header>
 
       <div className="space-y-10 leading-7">
@@ -50,8 +50,8 @@ const PrivacyPolicy: React.FC = () => (
               (Passthrough), is handled.
             </li>
             <li>
-              How the Game interacts with the Meta Platform SDK for entitlement checks, optional
-              in-app purchases (add-ons), cloud saves, achievements, and age category verification.
+              How the Game uses the Meta Platform SDK for two features only: the entitlement
+              check (does your account own the Game) and optional in-app purchases (add-ons).
             </li>
             <li>What platforms (Meta Platforms, Inc.) collect on their own behalf.</li>
           </ul>
@@ -151,43 +151,90 @@ const PrivacyPolicy: React.FC = () => (
 
         <section>
           <h2 className="mb-3 text-2xl font-semibold text-gray-900 dark:text-white">
-            5. Meta Platform SDK: Integrated Services
+            5. Meta Platform Features: User ID and In-App Purchases
           </h2>
           <p>
-            TinyTopple MR utilizes standard Meta Platform SDK features subject to Meta&apos;s
-            Developer Data Use Policy:
+            TinyTopple MR uses exactly two Meta Platform features, under Meta&apos;s Developer Data
+            Use Policy: <strong>User ID</strong> and <strong>In-App Purchases (IAP)</strong>. The
+            Game does not use cloud saves, achievements, leaderboards, friends lists, presence,
+            or age-category data.
           </p>
-          <ul className="mt-3 list-disc space-y-3 pl-6">
+
+          <h3 className="mb-2 mt-5 text-lg font-semibold text-gray-900 dark:text-white">
+            A. Data collected
+          </h3>
+          <ul className="list-disc space-y-2 pl-6">
             <li>
-              <strong>Entitlement Check:</strong> When the Game starts, it asks the Meta platform
-              whether your Meta account owns the Game. Only a yes/no answer is returned to the Game.
+              <strong>Meta User ID:</strong> the app-scoped ID Meta assigns to your account for
+              this Game. The Game does not read your name, display name, profile picture, email
+              address, friends, or date of birth.
             </li>
             <li>
-              <strong>In-App Purchases (Add-ons):</strong> The Game offers optional cosmetic add-ons
-              (room decorations, pets, sky toys, and ball/slingshot skins). Purchases are handled
-              entirely by Meta&apos;s checkout. To show prices and unlock the items you own, the Game
-              uses your Meta User ID with the Meta in-app purchase service to read your list of
-              purchased add-ons. We never see or store your payment details, and we do not keep
-              purchase records on our own servers. Your purchases stay linked to your Meta account
-              so they are restored on any headset where you sign in. Refunds and billing questions
-              are handled through Meta.
+              <strong>Entitlement result:</strong> a yes/no answer from Meta saying whether your
+              account owns the Game.
             </li>
             <li>
-              <strong>Cloud Backup (Cloud Saves):</strong> Your Meta Account ID is linked with your
-              game progress (stars, unlocked levels, and settings) so Meta can automatically restore
-              your saved game progress if you switch headsets or reinstall the game. This data is
-              transmitted directly from your headset to Meta&apos;s secure servers.
+              <strong>In-app purchase data:</strong> the list of add-ons your account owns (the
+              add-on SKU, Meta&apos;s purchase ID, and purchase time), and the store details of
+              each add-on (name, description, and localized price) so they can be shown in the
+              in-game shop.
+            </li>
+          </ul>
+          <p className="mt-3">
+            We never receive or store payment card details, billing addresses, or any other
+            payment information. Checkout runs entirely inside Meta&apos;s own purchase window.
+          </p>
+
+          <h3 className="mb-2 mt-5 text-lg font-semibold text-gray-900 dark:text-white">
+            B. How the data is used
+          </h3>
+          <ul className="list-disc space-y-2 pl-6">
+            <li>
+              <strong>To verify ownership:</strong> your User ID is used by the Meta platform to
+              confirm that your account owns the Game when it starts.
             </li>
             <li>
-              <strong>Achievements:</strong> Your Meta Account ID, achievement IDs unlocked, and
-              unlock timestamps are used to display unlocked achievements on your Meta Horizon
-              profile.
+              <strong>To sell and unlock add-ons:</strong> your User ID is used with the Meta IAP
+              service to open checkout when you choose to buy an add-on, to read which add-ons you
+              own, and to unlock those items in the Game.
             </li>
             <li>
-              <strong>Age Category Detection:</strong> A coarse age signal (e.g., child 10-12, teen
-              13-17, adult 18+) is provided directly by the Meta Horizon OS to ensure compliance
-              with Meta&apos;s Mixed Ages app guidelines and age-appropriate platform restrictions.
-              We never receive your exact date of birth or name.
+              <strong>To restore purchases:</strong> because purchases are tied to your Meta
+              account, they are restored automatically on any headset where you sign in.
+            </li>
+          </ul>
+          <p className="mt-3">
+            This data is used for nothing else. It is not used for advertising, analytics,
+            profiling, or tracking, and it is never sold or shared with third parties.
+          </p>
+
+          <h3 className="mb-2 mt-5 text-lg font-semibold text-gray-900 dark:text-white">
+            C. Where it is stored and for how long
+          </h3>
+          <ul className="list-disc space-y-2 pl-6">
+            <li>
+              The Game processes your User ID and purchase list on your headset only while the Game
+              is running. The Game keeps a local list of the add-on items you own on the headset
+              so they work offline; this list contains no User ID and is deleted when you uninstall
+              the Game.
+            </li>
+            <li>
+              We (the developer) do not run any servers. We do not copy, log, or store your User
+              ID or purchase data anywhere outside your headset.
+            </li>
+            <li>
+              Purchase records are kept by Meta Platforms, Inc. as part of your Meta account, under
+              the{' '}
+              <a
+                className={externalLinkClass}
+                href="https://www.meta.com/legal/quest/privacy-policy/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Meta Privacy Policy
+              </a>
+              . Sales reports Meta provides to us contain totals per add-on and do not identify
+              you.
             </li>
           </ul>
         </section>
@@ -196,38 +243,41 @@ const PrivacyPolicy: React.FC = () => (
           <h2 className="mb-3 text-2xl font-semibold text-gray-900 dark:text-white">
             6. How to Request Deletion of Your Data
           </h2>
-          <p>You have complete control over your data at all times:</p>
+          <p>You can delete your data, or ask us to delete it, at any time:</p>
           <ul className="mt-3 list-disc space-y-3 pl-6">
             <li>
-              <strong>Delete Cloud Save Backups (Self-Service):</strong> Sign in to your Meta
-              account on a browser, navigate to the{' '}
+              <strong>Request deletion from us:</strong> email{' '}
               <a
                 className={externalLinkClass}
-                href="https://secure.oculus.com/my/cloud-backup/"
+                href="mailto:arifa2908@gmail.com?subject=TinyTopple%20MR%20-%20Delete%20My%20Data"
+              >
+                arifa2908@gmail.com
+              </a>{' '}
+              with the subject &quot;TinyTopple MR - Delete My Data&quot;. You do not need to send
+              your User ID; your email is enough. We will delete any data we hold about you
+              (including support emails) and confirm by email within 30 days. As described above,
+              we do not store User IDs or purchase data on our side, so the confirmation will also
+              tell you how to remove the data Meta holds.
+            </li>
+            <li>
+              <strong>Delete data on your headset:</strong> uninstall TinyTopple MR from your Meta
+              Quest library. This immediately deletes the local save file, the list of owned
+              add-ons, and the positions of decorations you placed.
+            </li>
+            <li>
+              <strong>Delete data held by Meta (User ID and purchase history):</strong> your User
+              ID and purchase records belong to your Meta account. You can manage or delete them
+              in your Meta account&apos;s privacy settings, or by deleting your Meta account, as
+              described in the{' '}
+              <a
+                className={externalLinkClass}
+                href="https://www.meta.com/legal/quest/privacy-policy/"
                 target="_blank"
                 rel="noreferrer"
               >
-                Meta Cloud Backups Page
+                Meta Privacy Policy
               </a>
-              , locate TinyTopple MR, and click Delete.
-            </li>
-            <li>
-              <strong>Delete Local Headset Data:</strong> Uninstalling the game from your Meta Quest
-              headset via the Horizon OS library removes all local save files and cache immediately.
-            </li>
-            <li>
-              <strong>Purchase History:</strong> Purchase records are kept by Meta as part of your
-              Meta account. To review or delete them, use Meta&apos;s account and privacy settings.
-            </li>
-            <li>
-              <strong>Delete Support Correspondence:</strong> If you have emailed us for customer
-              or technical support and wish to have your email address and messages deleted, email
-              us at{' '}
-              <a className={externalLinkClass} href="mailto:arifa2908@gmail.com">
-                arifa2908@gmail.com
-              </a>{' '}
-              with the subject line &quot;Delete My Data&quot;. We will permanently delete your
-              records within 30 days.
+              . Refund and billing questions are also handled by Meta.
             </li>
           </ul>
         </section>
@@ -241,8 +291,8 @@ const PrivacyPolicy: React.FC = () => (
             <li>We do not knowingly collect personal contact information from children.</li>
             <li>We do not run behavioral advertising, profiling, or social chat features.</li>
             <li>
-              We rely on Meta&apos;s parent-managed accounts and built-in age category signals to
-              ensure age-appropriate safety standards.
+              We rely on Meta&apos;s account age requirements and parent-managed accounts for
+              age-appropriate safety.
             </li>
           </ul>
           <p className="mt-3">
@@ -264,7 +314,9 @@ const PrivacyPolicy: React.FC = () => (
               (Art. 6(1)(f) GDPR).
             </li>
             <li>
-              Cloud saves, achievements, entitlement checks, and in-app purchases are processed by
+              Your User ID and in-app purchase data are used to perform our contract with you
+              (delivering the Game and the add-ons you buy, Art. 6(1)(b) GDPR). Entitlement checks
+              and purchases are also processed by
               Meta Platforms, Inc. as an independent data controller under Meta&apos;s legal
               frameworks.
             </li>
@@ -287,7 +339,7 @@ const PrivacyPolicy: React.FC = () => (
             </li>
             <li>
               <strong>Your Rights:</strong> You have the right to request access to or deletion of
-              any support data we hold. Contact us at{' '}
+              any data we hold, as described in Section 6. Contact us at{' '}
               <a className={externalLinkClass} href="mailto:arifa2908@gmail.com">
                 arifa2908@gmail.com
               </a>{' '}
