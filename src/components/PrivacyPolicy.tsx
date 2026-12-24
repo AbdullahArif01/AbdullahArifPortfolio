@@ -29,8 +29,8 @@ const PrivacyPolicy: React.FC = () => (
           </p>
           <p className="mt-3">
             Contact for privacy inquiries and data requests:{' '}
-            <a className={externalLinkClass} href="mailto:arifa2908@gmail.com">
-              arifa2908@gmail.com
+            <a className={externalLinkClass} href="mailto:loopdotstudios@gmail.com">
+              loopdotstudios@gmail.com
             </a>
           </p>
         </section>
@@ -249,9 +249,9 @@ const PrivacyPolicy: React.FC = () => (
               <strong>Request deletion from us:</strong> email{' '}
               <a
                 className={externalLinkClass}
-                href="mailto:arifa2908@gmail.com?subject=TinyTopple%20MR%20-%20Delete%20My%20Data"
+                href="mailto:loopdotstudios@gmail.com?subject=TinyTopple%20MR%20-%20Delete%20My%20Data"
               >
-                arifa2908@gmail.com
+                loopdotstudios@gmail.com
               </a>{' '}
               with the subject &quot;TinyTopple MR - Delete My Data&quot;. You do not need to send
               your User ID; your email is enough. We will delete any data we hold about you
@@ -340,8 +340,8 @@ const PrivacyPolicy: React.FC = () => (
             <li>
               <strong>Your Rights:</strong> You have the right to request access to or deletion of
               any data we hold, as described in Section 6. Contact us at{' '}
-              <a className={externalLinkClass} href="mailto:arifa2908@gmail.com">
-                arifa2908@gmail.com
+              <a className={externalLinkClass} href="mailto:loopdotstudios@gmail.com">
+                loopdotstudios@gmail.com
               </a>{' '}
               without fear of discrimination.
             </li>
@@ -363,8 +363,8 @@ const PrivacyPolicy: React.FC = () => (
             </li>
             <li>
               <strong>Email:</strong>{' '}
-              <a className={externalLinkClass} href="mailto:arifa2908@gmail.com">
-                arifa2908@gmail.com
+              <a className={externalLinkClass} href="mailto:loopdotstudios@gmail.com">
+                loopdotstudios@gmail.com
               </a>
             </li>
           </ul>
