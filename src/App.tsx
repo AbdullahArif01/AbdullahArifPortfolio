@@ -14,6 +14,7 @@ import BackToTop from './components/BackToTop';
 import ProjectsList from './components/ProjectsList';
 import ProjectDetail from './components/ProjectDetail';
 import PrivacyPolicy from './components/PrivacyPolicy';
+import ImBarberPrivacyPolicy from './components/ImBarberPrivacyPolicy';
 
 function HomePage() {
   return (
@@ -41,6 +42,7 @@ function App() {
               <Route path="/projects" element={<ProjectsList />} />
               <Route path="/projects/:projectId" element={<ProjectDetail />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+              <Route path="/imbarber-privacy-policy" element={<ImBarberPrivacyPolicy />} />
             </Routes>
           </main>
           <Footer />
