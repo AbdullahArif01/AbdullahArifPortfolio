@@ -214,7 +214,11 @@ const ImBarberPrivacyPolicy: React.FC = () => {
 
           <section>
             <h2 className={h2}>8. How to Delete Your Data</h2>
-            <ul className="list-disc space-y-3 pl-6">
+            <p>
+              Every player can ask for their data to be deleted, wherever they live and whatever their age. Deletion
+              is always free of charge, and you do not need to explain why.
+            </p>
+            <ul className="mt-3 list-disc space-y-3 pl-6">
               <li>
                 <strong>Ask us to delete your data:</strong> email <Mail subject="Im Barber - Delete My Data" /> with
                 the subject &quot;Im Barber - Delete My Data&quot;. You do not need to send your User ID. We will delete
@@ -233,6 +237,12 @@ const ImBarberPrivacyPolicy: React.FC = () => {
                 account, as described in the <MetaPolicyLink />. Refunds and billing are handled by Meta.
               </li>
             </ul>
+            <p className="mt-3">
+              <strong>Exceptions:</strong> we cannot delete records that Meta keeps as an independent controller
+              (your account, purchase history and achievements), because we have no access to them; we will tell
+              you how to ask Meta instead. If a law requires us to keep a record of your request, we keep only that
+              record, for as long as the law requires, and delete everything else.
+            </p>
           </section>
 
           <section>
