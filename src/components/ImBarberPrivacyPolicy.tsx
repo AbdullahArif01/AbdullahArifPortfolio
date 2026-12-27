@@ -5,7 +5,7 @@ const link =
 const h2 = 'mb-3 text-2xl font-semibold text-gray-900 dark:text-white';
 const h3 = 'mb-2 mt-5 text-lg font-semibold text-gray-900 dark:text-white';
 const EMAIL = 'loopdotstudios@gmail.com';
-const GAME = 'ImBarber: Shave and Cut';
+const GAME = 'Im Barber Cut & Shave';
 const META_POLICY = 'https://www.meta.com/legal/quest/privacy-policy/';
 
 const MetaPolicyLink: React.FC = () => (
@@ -20,7 +20,7 @@ const Mail: React.FC<{ subject?: string }> = ({ subject }) => (
   </a>
 );
 
-/** Privacy policy for ImBarber: Shave and Cut (Meta Quest). Reached by direct link only (no navigation entry). */
+/** Privacy policy for Im Barber Cut & Shave (Meta Quest). Reached by direct link only (no navigation entry). */
 const ImBarberPrivacyPolicy: React.FC = () => {
   useEffect(() => {
     const prevTitle = document.title;
@@ -230,8 +230,8 @@ const ImBarberPrivacyPolicy: React.FC = () => {
             <h2 className={h2}>8. How to Delete Your Data</h2>
             <ul className="list-disc space-y-3 pl-6">
               <li>
-                <strong>Ask us to delete your data:</strong> email <Mail subject="ImBarber - Delete My Data" /> with
-                the subject &quot;ImBarber - Delete My Data&quot;. You do not need to send your User ID. We will delete
+                <strong>Ask us to delete your data:</strong> email <Mail subject="Im Barber - Delete My Data" /> with
+                the subject &quot;Im Barber - Delete My Data&quot;. You do not need to send your User ID. We will delete
                 anything we hold about you (in practice, only support emails) and confirm within 30 days, with steps
                 to remove the data Meta holds.
               </li>
@@ -255,7 +255,7 @@ const ImBarberPrivacyPolicy: React.FC = () => {
               Because the Game keeps its data in its private storage on your headset and we run no servers, there is
               no database of player data to breach. We never ask for your Meta login and never store access tokens or
               app secrets in a way others could read them. If you find a security problem in the Game, please report it
-              to <Mail subject="ImBarber - Security Report" /> and we will fix it promptly.
+              to <Mail subject="Im Barber - Security Report" /> and we will fix it promptly.
             </p>
           </section>
 
