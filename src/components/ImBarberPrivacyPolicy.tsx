@@ -209,9 +209,10 @@ const ImBarberPrivacyPolicy: React.FC = () => {
           <section>
             <h2 className={h2}>6. Sharing Photos (Only When You Choose To)</h2>
             <p>
-              If you press Share on one of your in-game photos, the Game hands that one image to the Android share
-              sheet on your headset, and you pick where it goes. The Game does not send it anywhere itself, and we do
-              not receive it. What happens next is governed by the app or person you share it with. Sharing is never
+              If you press Share on one of your in-game photos, the Game places that one photo in a postcard frame
+              (the Game's logo and name), saves the postcard to the Pictures/ImBarber folder on your headset, and hands
+              it to the Android share sheet, where you pick where it goes. The Game does not send it anywhere itself, and
+              we do not receive it. What happens next is governed by the app or person you share it with. Sharing is never
               required and is never rewarded in the Game.
             </p>
           </section>
@@ -236,8 +237,9 @@ const ImBarberPrivacyPolicy: React.FC = () => {
               </li>
               <li>
                 <strong>Delete data on your headset:</strong> uninstall the Game. This deletes your progress, settings,
-                photos and the owned add-ons cache immediately. Photos you shared with other apps are kept by those
-                apps.
+                photos and the owned add-ons cache immediately. Postcards you shared stay in the headset's
+                Pictures/ImBarber folder until you delete them there, and photos you shared with other apps are kept by
+                those apps.
               </li>
               <li>
                 <strong>Data held by Meta</strong> (User ID, purchase history, achievements) belongs to your Meta
