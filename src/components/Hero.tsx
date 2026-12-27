@@ -230,7 +230,7 @@ const Hero: React.FC = () => {
             {[
               { icon: GitHub, url: "https://github.com" },
               { icon: Linkedin, url: "https://linkedin.com" },
-              { icon: Mail, url: "mailto:ak25117@gmail.com" }
+              { icon: Mail, url: "mailto:loopdotstudios@gmail.com" }
             ].map((social, i) => (
               <motion.a
                 key={i}

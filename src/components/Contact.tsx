@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { Mail, Phone, MapPin, Send, Download } from 'lucide-react';
+import { Mail, Phone, MapPin, Send } from 'lucide-react';
 
 const Contact: React.FC = () => {
   const [ref, inView] = useInView({
@@ -170,8 +170,8 @@ const Contact: React.FC = () => {
                     </div>
                     <div>
                       <p className="text-sm text-gray-500 dark:text-gray-400">Email</p>
-                      <a href="mailto:arifa2908@gmail.com" className="text-gray-900 dark:text-white hover:text-primary-600 dark:hover:text-primary-400">
-                        arifa2908@gmail.com
+                      <a href="mailto:loopdotstudios@gmail.com" className="text-gray-900 dark:text-white hover:text-primary-600 dark:hover:text-primary-400">
+                        loopdotstudios@gmail.com
                       </a>
                     </div>
                   </div>
@@ -199,21 +199,6 @@ const Contact: React.FC = () => {
                       </p>
                     </div>
                   </div>
-                </div>
-
-                <div className="mt-8">
-                  <h4 className="font-medium text-gray-900 dark:text-white mb-4">Resume</h4>
-                  <motion.a
-                    href="/Abdullah_Arif_CV.pdf"
-                    className="inline-flex items-center px-4 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors shadow-sm relative overflow-hidden"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <Download size={16} className="mr-2" />
-                    Download CV
-                  </motion.a>
                 </div>
 
                 {/* 3D Map Element */}
