@@ -51,20 +51,6 @@ const ImBarberPrivacyPolicy: React.FC = () => {
 
         <div className="space-y-10 leading-7">
           <section>
-            <h2 className={h2}>In short</h2>
-            <ul className="list-disc space-y-2 pl-6">
-              <li>No accounts, no ads, no analytics, no tracking, and no servers of our own.</li>
-              <li>Your progress, settings and in-game photos stay on your headset.</li>
-              <li>
-                The Game uses your Meta User ID only through Meta&apos;s own services: to check that you own the Game,
-                to sell and restore the two customer packs, and to unlock achievements.
-              </li>
-              <li>Hand tracking and room data are used live on the headset and are never saved or sent anywhere.</li>
-              <li>We never sell or share your data.</li>
-            </ul>
-          </section>
-
-          <section>
             <h2 className={h2}>1. Who We Are</h2>
             <p>
               {GAME} (&quot;the Game&quot;, &quot;we&quot;, &quot;us&quot;, &quot;our&quot;) is a single-player
