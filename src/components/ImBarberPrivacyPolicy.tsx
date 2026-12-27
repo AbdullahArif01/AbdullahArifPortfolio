@@ -54,8 +54,8 @@ const ImBarberPrivacyPolicy: React.FC = () => {
             <h2 className={h2}>1. Who We Are</h2>
             <p>
               {GAME} (&quot;the Game&quot;, &quot;we&quot;, &quot;us&quot;, &quot;our&quot;) is a single-player
-              virtual reality and mixed reality barber shop game for Meta Quest headsets, made by ExpertGamers. We are
-              the data controller (under the EU General Data Protection Regulation (GDPR) and similar laws) for the
+              virtual reality and mixed reality barber shop game for Meta Quest headsets, made by ExpertGamers, the game
+              studio of Abdullah Arif (Pakistan). Abdullah Arif is the data controller (under the EU General Data Protection Regulation (GDPR) and similar laws) for the
               limited data described in this Policy.
             </p>
             <p className="mt-3">
@@ -311,7 +311,7 @@ const ImBarberPrivacyPolicy: React.FC = () => {
                 <strong>Game:</strong> {GAME}
               </li>
               <li>
-                <strong>Developer:</strong> ExpertGamers
+                <strong>Developer:</strong> ExpertGamers (Abdullah Arif, Pakistan)
               </li>
               <li>
                 <strong>Email:</strong> <Mail />
