@@ -15,6 +15,7 @@ import ProjectsList from './components/ProjectsList';
 import ProjectDetail from './components/ProjectDetail';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import ImBarberPrivacyPolicy from './components/ImBarberPrivacyPolicy';
+import TableTennisPrivacyPolicy from './components/TableTennisPrivacyPolicy';
 
 function HomePage() {
   return (
@@ -43,6 +44,7 @@ function App() {
               <Route path="/projects/:projectId" element={<ProjectDetail />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
               <Route path="/imbarber-privacy-policy" element={<ImBarberPrivacyPolicy />} />
+              <Route path="/tabletennis-privacy-policy" element={<TableTennisPrivacyPolicy />} />
             </Routes>
           </main>
           <Footer />
