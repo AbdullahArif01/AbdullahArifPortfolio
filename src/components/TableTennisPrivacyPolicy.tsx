@@ -46,7 +46,7 @@ const TableTennisPrivacyPolicy: React.FC = () => {
             Privacy Policy
           </h1>
           <p className="mt-3 text-xl font-medium text-gray-600 dark:text-gray-300">{GAME}</p>
-          <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">Last updated: December 30, 2026</p>
+          <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">Last updated: December 31, 2026</p>
         </header>
 
         <div className="space-y-10 leading-7">
@@ -83,9 +83,9 @@ const TableTennisPrivacyPolicy: React.FC = () => {
                 longest rally, fastest hit).
               </li>
               <li>
-                <strong>Settings:</strong> handedness, serve assist, volume (music, effects, crowd), haptics, comfort
-                options (seated table height, stepping with the thumbstick), paddle grip angle and offset, the last
-                place you played and the table and paddle skins you picked.
+                <strong>Settings:</strong> handedness, serve assist, volume (music and effects), haptics, comfort
+                and movement options (seated table height; smooth, teleport or side-step movement), paddle grip angle
+                and offset, the last place you played and the racket and ball skins you picked.
               </li>
               <li>
                 <strong>Owned add-ons cache:</strong> a list of the add-ons your account owns, so they work offline.
@@ -143,8 +143,9 @@ const TableTennisPrivacyPolicy: React.FC = () => {
               <li>
                 <strong>In-app purchase data:</strong> which add-ons your account owns (the add-on SKU, Meta&apos;s
                 purchase ID and purchase time) and each add-on&apos;s store details (name, description, localized
-                price) for the in-game shop. The add-ons are optional table skins, paddle skins and four extra places
-                (Beach Sunset, Snowy Cabin, City Rooftop and Zen Garden).
+                price) for the in-game shop. The add-ons are optional packs: the Rackets &amp; Balls Pack (racket and ball
+                skins), the Places Pack (four extra places: Beach Sunset, Snowy Cabin, City Rooftop and Zen Garden) and
+                the Champions Bundle with both.
               </li>
               <li>
                 <strong>Downloadable content:</strong> the list of add-on place files available to your account and
