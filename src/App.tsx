@@ -16,6 +16,7 @@ import ProjectDetail from './components/ProjectDetail';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import ImBarberPrivacyPolicy from './components/ImBarberPrivacyPolicy';
 import TableTennisPrivacyPolicy from './components/TableTennisPrivacyPolicy';
+import ChampionsPrivacyPolicy, { PICKLEBALL, TENNIS, BADMINTON, FOOSBALL } from './components/ChampionsPrivacyPolicy';
 
 function HomePage() {
   return (
@@ -45,6 +46,10 @@ function App() {
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
               <Route path="/imbarber-privacy-policy" element={<ImBarberPrivacyPolicy />} />
               <Route path="/tabletennis-privacy-policy" element={<TableTennisPrivacyPolicy />} />
+              <Route path="/pickleball-privacy-policy" element={<ChampionsPrivacyPolicy g={PICKLEBALL} />} />
+              <Route path="/tennis-privacy-policy" element={<ChampionsPrivacyPolicy g={TENNIS} />} />
+              <Route path="/badminton-privacy-policy" element={<ChampionsPrivacyPolicy g={BADMINTON} />} />
+              <Route path="/foosball-privacy-policy" element={<ChampionsPrivacyPolicy g={FOOSBALL} />} />
             </Routes>
           </main>
           <Footer />
